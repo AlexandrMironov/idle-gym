@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  color: #f2f4f2;
+  background: #141916;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  width: min(100% - 2rem, 64rem);
+  margin: clamp(1.5rem, 5vw, 4rem) auto;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1rem;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+p {
+  color: #bac4bb;
+}
+
+#game {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid #38463d;
+  background: #1b241e;
+}
